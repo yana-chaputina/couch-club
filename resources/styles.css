@@ -1,0 +1,126 @@
+/* Common rules */
+
+html {
+    font-family: "Caveat";
+    font-size: 22px;
+    background-color: rgb(242, 222, 191);
+    color: rgb(61, 34, 1);
+}
+
+body {
+    margin: 0 0.3rem;
+}
+
+section {
+    margin: 0.5rem;
+}
+
+/* Banner section */
+
+#banner {
+    margin: 0;
+    background-image: url("./images/couch_club_logo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    min-height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#banner .container {
+    text-align: center;
+    color: rgb(242, 222, 191);
+    margin: 4.5em;
+}
+
+#banner .container h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+#banner .container h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+/* About section */
+
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.about-container-item {
+    width: 30%;
+    margin: 2em 1em;
+    display: flex;
+    flex-flow: column;
+}
+
+.about-container-item img {
+    width:100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    border: solid 0.1rem rgb(61, 34, 1);
+}
+
+.about-container-item h3 {
+    text-align: center;
+    font-weight: 200;
+}
+
+/* Quote Section */
+
+#quote {
+    padding: 1em;
+    border: solid 0.1rem rgb(61, 34, 1);
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+#quote h4 {
+    text-align: right;
+    font-weight: 200;
+}
+
+#contact {
+    margin: 2rem;
+    text-align: center;
+}
+
+/* Contact section */
+
+a {
+    font: 500 2rem "Caveat", cursive;
+    color: rgb(242, 222, 191);
+    text-decoration: none;
+    background: rgb(61, 34, 1);
+    border-radius: 5%;
+    padding: 1% 4%;
+    text-align: center;
+}
+
+a:hover, a:visited {
+    color: rgb(242, 222, 191);
+}
+
+/* Responsive design */
+
+@media only screen and (max-width:450px) {
+    html {
+        font-size: 10px;
+    }
+
+    #banner .container {
+        margin: 2em;
+    }
+
+
+    .about-container-item {
+        width: 70%;
+    }
+}
